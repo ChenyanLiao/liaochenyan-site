@@ -1,0 +1,1 @@
+import{n as e}from"./x-CX5PQt2H.js";var t=e(`ArrowUp`,[[`path`,{d:`m5 12 7-7 7 7`,key:`hav0vg`}],[`path`,{d:`M12 19V5`,key:`x0mq9r`}]]),n=e(`Minus`,[[`path`,{d:`M5 12h14`,key:`1ays0h`}]]),r=e(`Plus`,[[`path`,{d:`M5 12h14`,key:`1ays0h`}],[`path`,{d:`M12 5v14`,key:`s699le`}]]);export{n,t as r,r as t};
